@@ -9,167 +9,40 @@
 <meta property="og:title" content="تربل اس Triple S للأنظمة الذكية وحلول التيار الخفيف">
 <meta property="og:description" content="أمانك يبدأ من هنا. كاميرات مراقبة، شبكات، إنتركم وأنظمة ذكية بالتركيب والضمان في الشروق ومدينتي والرحاب وبدر.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://tripleshomeauto.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"تربل اس Triple S للأنظمة الذكية وحلول التيار الخفيف","telephone":"+201095611634","areaServed":["مدينة الشروق","مدينتي","الرحاب","وصال","مدينة بدر","حدائق العاصمة"],"description":"توريد وتركيب كاميرات مراقبة وأنظمة التيار الخفيف والشبكات والإنتركم والأقفال الذكية"}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"تربل اس Triple S للأنظمة الذكية وحلول التيار الخفيف","telephone":"+201095611634","url":"https://tripleshomeauto.github.io/","areaServed":["مدينة الشروق","مدينتي","الرحاب","وصال","مدينة بدر","حدائق العاصمة"],"description":"توريد وتركيب كاميرات مراقبة وأنظمة التيار الخفيف والشبكات والإنتركم والأقفال الذكية"}
 </script>
-<style>
-:root{
-  --bg:#0a1220; --bg2:#0f1c33; --card:#13233f; --line:#1e3358;
-  --blue:#2f7bff; --blue2:#5aa0ff; --gold:#f5a623; --gold2:#ffc85c;
-  --txt:#eef4ff; --mut:#9fb2d0; --wa:#25d366;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden}
-a{text-decoration:none;color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(10,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.25rem}
-.logo .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#0b3b8f);display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:900;color:#fff;letter-spacing:.5px;border:1px solid #3d6cc9}
-.logo small{display:block;font-size:.62rem;color:var(--mut);font-weight:600;line-height:1.2}
-.nav-links{display:flex;gap:22px;font-weight:700;font-size:.92rem}
-.nav-links a{color:var(--mut);transition:.2s}
-.nav-links a:hover{color:var(--gold)}
-.nav-cta{display:flex;gap:10px}
-@media(max-width:860px){.nav-links{display:none}}
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;border-radius:12px;padding:13px 24px;font-size:1rem;transition:.2s;border:1px solid transparent;cursor:pointer;font-family:inherit}
-.btn-wa{background:var(--wa);color:#04240f}
-.btn-wa:hover{filter:brightness(1.1)}
-.btn-gold{background:linear-gradient(135deg,var(--gold),#e08700);color:#241300}
-.btn-gold:hover{filter:brightness(1.08)}
-.btn-ghost{border-color:var(--line);color:var(--txt);background:rgba(255,255,255,.03)}
-.btn-ghost:hover{border-color:var(--blue)}
-.btn-sm{padding:10px 18px;font-size:.9rem;border-radius:10px}
-/* hero */
-.hero{position:relative;padding:76px 0 60px;background:
-  radial-gradient(700px 340px at 85% -10%,rgba(47,123,255,.22),transparent 60%),
-  radial-gradient(560px 300px at 8% 110%,rgba(245,166,35,.12),transparent 60%),var(--bg)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(47,123,255,.12);border:1px solid rgba(47,123,255,.4);color:var(--blue2);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:18px}
-h1{font-size:2.7rem;font-weight:900;line-height:1.35;margin-bottom:14px}
-h1 .hl{color:var(--gold)}
-.hero p.lead{color:var(--mut);font-size:1.08rem;max-width:520px;margin-bottom:26px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-art{background:linear-gradient(160deg,var(--bg2),#0b1830);border:1px solid var(--line);border-radius:22px;padding:26px;position:relative;overflow:hidden}
-.hero-art::after{content:"";position:absolute;inset:auto -40% -55% auto;width:340px;height:340px;background:radial-gradient(circle,rgba(47,123,255,.28),transparent 70%)}
-.cam-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.cam-tile{background:#0d1a30;border:1px solid var(--line);border-radius:14px;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--mut);font-size:.78rem;font-weight:700;position:relative}
-.cam-tile .rec{position:absolute;top:10px;inset-inline-start:12px;display:flex;align-items:center;gap:5px;color:#ff5b5b;font-size:.66rem;font-weight:800}
-.cam-tile .rec i{width:7px;height:7px;border-radius:50%;background:#ff5b5b;animation:blink 1.4s infinite}
-@keyframes blink{50%{opacity:.2}}
-.stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
-.stat b{display:block;font-size:1.5rem;color:var(--gold);font-weight:900}
-.stat span{color:var(--mut);font-size:.85rem;font-weight:600}
-/* areas strip */
-.areas{background:var(--bg2);border-block:1px solid var(--line);padding:14px 0}
-.areas .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
-.areas .lbl{color:var(--gold);font-weight:800;font-size:.92rem}
-.chip{background:rgba(255,255,255,.04);border:1px solid var(--line);padding:6px 16px;border-radius:999px;font-size:.88rem;font-weight:700;color:var(--txt)}
-/* sections */
-section{padding:64px 0}
-.sec-head{text-align:center;max-width:640px;margin:0 auto 40px}
-.sec-head .kicker{color:var(--blue2);font-weight:800;font-size:.88rem;letter-spacing:.5px}
-.sec-head h2{font-size:2rem;font-weight:900;margin:8px 0 10px}
-.sec-head p{color:var(--mut)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-@media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr);gap:12px}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s;position:relative}
-.card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.card .ico{width:48px;height:48px;border-radius:12px;background:rgba(47,123,255,.14);border:1px solid rgba(47,123,255,.35);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.card h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
-.card p{color:var(--mut);font-size:.92rem;margin-bottom:14px}
-.card ul{list-style:none;margin-bottom:16px}
-.card ul li{color:var(--mut);font-size:.88rem;padding-inline-start:18px;position:relative;margin-bottom:5px}
-.card ul li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--gold)}
-.link-more{color:var(--blue2);font-weight:800;font-size:.9rem}
-/* packages */
-.pkg{background:linear-gradient(170deg,var(--card),#0e1c35);text-align:center}
-.pkg .tag{position:absolute;top:-13px;inset-inline-start:50%;transform:translateX(50%);background:var(--gold);color:#241300;font-size:.75rem;font-weight:900;padding:4px 16px;border-radius:999px}
-.pkg .big{font-size:2.1rem;font-weight:900;color:var(--blue2);margin:6px 0 2px}
-.pkg .sub{color:var(--mut);font-size:.85rem;margin-bottom:14px}
-.pkg ul{text-align:start}
-.price-note{color:var(--gold);font-weight:800;font-size:.9rem;margin-bottom:14px}
-/* products */
-.prod{display:flex;gap:16px;align-items:flex-start}
-.prod .ico{flex-shrink:0;margin:0}
-.prod h3{margin-bottom:4px}
-.prod p{margin-bottom:10px}
-/* why */
-.why{background:var(--bg2);border-block:1px solid var(--line)}
-.why .card{text-align:center}
-.why .ico{margin-inline:auto}
-/* portfolio */
-.pf-card{aspect-ratio:16/10;border-radius:18px;border:1px solid var(--line);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px;background:linear-gradient(160deg,#12223e,#0b1730)}
-.pf-card::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 160px at 80% 0%,rgba(47,123,255,.18),transparent)}
-.pf-card .cap{position:relative;font-weight:800}
-.pf-card .cap small{display:block;color:var(--mut);font-weight:600}
-/* calculator */
-.calc{background:linear-gradient(160deg,var(--bg2),#0b1830);border:1px solid var(--line);border-radius:22px;padding:34px;max-width:760px;margin:0 auto}
-.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-@media(max-width:640px){.calc .row{grid-template-columns:1fr}}
-.calc label{display:block;font-weight:800;font-size:.9rem;margin-bottom:8px;color:var(--blue2)}
-.calc select,.calc input{width:100%;background:#0c1830;border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:13px 14px;font-family:inherit;font-size:1rem}
-.calc select:focus,.calc input:focus{outline:none;border-color:var(--blue)}
-/* blog */
-.blog .card{padding:0;overflow:hidden}
-.blog .thumb{aspect-ratio:16/8;background:linear-gradient(140deg,#14294c,#0c1830);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
-.blog .body{padding:20px}
-.blog .body h3{font-size:1.02rem}
-.blog .body p{font-size:.88rem}
-/* contact */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
-.c-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.c-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
-.c-row:last-child{border:0}
-.c-row .ico{width:44px;height:44px;border-radius:12px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.35);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.c-row b{display:block}
-.c-row span{color:var(--mut);font-size:.88rem;direction:ltr;display:inline-block}
-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-@media(max-width:640px){form .row{grid-template-columns:1fr}}
-form input,form select,form textarea{width:100%;background:#0c1830;border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:13px 14px;font-family:inherit;font-size:.98rem;margin-bottom:0}
-form label{display:block;font-weight:700;font-size:.85rem;margin-bottom:6px;color:var(--mut)}
-/* footer */
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-/* floating */
-.fab-wa{position:fixed;bottom:20px;inset-inline-start:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-.fab-call{position:fixed;bottom:92px;inset-inline-start:20px;z-index:60;width:48px;height:48px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(47,123,255,.4)}
-</style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#top">
+    <a class="logo" href="index.html">
       <span class="mark">SSS</span>
       <span>تربل اس<small>Triple S للأنظمة الذكية والتيار الخفيف</small></span>
     </a>
+    <input type="checkbox" id="menu-toggle">
     <nav class="nav-links">
-      <a href="#services">خدماتنا</a>
-      <a href="#packages">الباقات</a>
-      <a href="#products">المنتجات</a>
-      <a href="#work">سابقة الأعمال</a>
-      <a href="#calc">احسب تكلفتك</a>
-      <a href="#blog">الدليل الاسترشادي</a>
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="services.html">خدماتنا</a>
+      <a href="products.html">المنتجات والباقات</a>
+      <a href="portfolio.html">سابقة الأعمال</a>
+      <a href="blog.html">المدونة</a>
+      <a href="contact.html">تواصل معنا</a>
     </nav>
-    <div class="nav-cta">
+    <div style="display:flex;gap:10px;align-items:center">
       <a class="btn btn-wa btn-sm" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">واتساب</a>
+      <label class="burger" for="menu-toggle" aria-label="القائمة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></label>
     </div>
   </div>
 </header>
 
-<section class="hero" id="top">
+<section class="hero">
   <div class="wrap">
     <div>
       <span class="badge">معاينة فنية مجانية داخل نطاق خدمتنا</span>
@@ -177,7 +50,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
       <p class="lead">تربل اس للأنظمة الذكية وحلول التيار الخفيف: توريد وتركيب كاميرات المراقبة، الشبكات والواي فاي، الإنتركم، الأقفال الذكية وأنظمة الصوت وإنذار الحريق، بضمان حقيقي ودعم فني مستمر في الشروق، مدينتي، الرحاب، وصال، بدر وحدائق العاصمة.</p>
       <div class="hero-cta">
         <a class="btn btn-wa" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">تواصل واتساب الآن</a>
-        <a class="btn btn-gold" href="#contact">اطلب معاينة مجانية</a>
+        <a class="btn btn-gold" href="contact.html">اطلب معاينة مجانية</a>
       </div>
       <div class="stats">
         <div class="stat"><b>+6</b><span>مناطق خدمة</span></div>
@@ -208,7 +81,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   </div>
 </div>
 
-<section id="services">
+<section>
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">خدماتنا</div>
@@ -219,86 +92,55 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
         <h3>أنظمة المراقبة والأمان</h3>
-        <ul>
-          <li>توريد وتركيب كاميرات IP وAnalog</li>
-          <li>ربط الكاميرات بالموبايل من أي مكان</li>
-          <li>مراقبة عن بُعد بدون خط أرضي عبر راوترات 4G</li>
-          <li>صيانة وتحديث الأنظمة القديمة</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>كاميرات IP وAnalog، ربط بالموبايل، ومراقبة عن بُعد حتى بدون خط أرضي.</p>
+        <a class="link-more" href="services.html#cctv">التفاصيل ←</a>
       </div>
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><path d="M5 12a11 11 0 0114 0M8.5 15.5a6 6 0 017 0M12 19h.01"/></svg></div>
         <h3>الشبكات والإنترنت</h3>
-        <ul>
-          <li>تأسيس شبكات داخلية للمنازل والشركات</li>
-          <li>حل مشاكل ضعف الواي فاي وتوزيع Access Points</li>
-          <li>برمجة الراوترات وتأمين الشبكات</li>
-          <li>ربط الفروع ببعضها</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>تأسيس شبكات، حل ضعف الواي فاي، وتوزيع Access Points احترافي.</p>
+        <a class="link-more" href="services.html#network">التفاصيل ←</a>
       </div>
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
         <h3>أنظمة الإنتركم</h3>
-        <ul>
-          <li>تركيب وصيانة إنتركم صوتي ومرئي للفلل والعمارات</li>
-          <li>ربط الإنتركم بالهاتف الذكي</li>
-          <li>صيانة الأنظمة الشهيرة: Hikvision وCommax وGolmar وAUTA</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%85" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>إنتركم صوتي ومرئي للفلل والعمارات، مع الرد من الموبايل.</p>
+        <a class="link-more" href="services.html#intercom">التفاصيل ←</a>
       </div>
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div>
         <h3>الأقفال الذكية والتحكم بالدخول</h3>
-        <ul>
-          <li>كوالين ذكية بالبصمة والكارت والرقم السري</li>
-          <li>أنظمة Access Control للشركات والعيادات</li>
-          <li>أجهزة الحضور والانصراف</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D9%82%D9%81%D8%A7%D9%84%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85%20%D8%A8%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>كوالين بالبصمة والكارت، Access Control وأجهزة حضور وانصراف.</p>
+        <a class="link-more" href="services.html#access">التفاصيل ←</a>
       </div>
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a9 9 0 010 14"/></svg></div>
         <h3>الأنظمة الصوتية وإنذار الحريق</h3>
-        <ul>
-          <li>ساوند سيستم للمحلات والكافيهات والمساجد</li>
-          <li>تأسيس وتركيب أنظمة إنذار حريق معتمدة للمنشآت التجارية والإدارية</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A%D8%A9%20%D9%88%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D9%82" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>ساوند سيستم للمحلات والمساجد، وإنذار حريق معتمد للمنشآت.</p>
+        <a class="link-more" href="services.html#sound">التفاصيل ←</a>
       </div>
       <div class="card">
         <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.8"><path d="M14.7 6.3a5 5 0 00-7 7l-3 3 3 3 3-3a5 5 0 007-7l-3.5 3.5-2.5-2.5 3.5-3.5z"/></svg></div>
         <h3>عقود الصيانة الدورية</h3>
-        <ul>
-          <li>باقات صيانة شهرية وسنوية للشركات والمحلات والعمارات</li>
-          <li>متابعة دورية تضمن عمل الكاميرات والشبكات بدون أعطال</li>
-        </ul>
-        <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">اطلب الخدمة الآن ←</a>
+        <p>باقات صيانة شهرية وسنوية تضمن استمرارية أنظمتك بدون أعطال.</p>
+        <a class="link-more" href="services.html#maintenance">التفاصيل ←</a>
       </div>
     </div>
   </div>
 </section>
 
-<section id="packages" class="why" style="background:var(--bg)">
+<section class="why">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">الباقات الجاهزة</div>
-      <h2>باقات متكاملة شاملة التركيب والبرمجة</h2>
-      <p>اختار الباقة المناسبة وابعتلنا، والسعر النهائي بعد المعاينة المجانية.</p>
+      <div class="kicker">الباقات الأكثر طلباً</div>
+      <h2>باقات جاهزة شاملة التركيب والبرمجة</h2>
     </div>
-    <div class="grid3">
+    <div class="grid2" style="max-width:820px;margin:0 auto">
       <div class="card pkg">
         <span class="tag">الأكثر طلباً</span>
         <h3>باقة كاميرات المراقبة</h3>
         <div class="big">2 / 4 / 8</div>
         <div class="sub">كاميرا للمحلات والعيادات والفلل</div>
-        <ul>
-          <li>كاميرات عالية الجودة ليلي ونهاري</li>
-          <li>جهاز تسجيل وهارد تخزين</li>
-          <li>ربط كامل بالموبايل</li>
-          <li>تركيب وبرمجة وضمان</li>
-        </ul>
         <div class="price-note">السعر حسب المعاينة</div>
         <a class="btn btn-wa btn-sm" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9" target="_blank" rel="noopener">اطلب الباقة</a>
       </div>
@@ -306,77 +148,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
         <h3>باقة تقوية الواي فاي</h3>
         <div class="big">تغطية كاملة</div>
         <div class="sub">للفلل والدوبلكس متعددة الأدوار</div>
-        <ul>
-          <li>معاينة وقياس الإشارة في كل دور</li>
-          <li>توزيع Access Points احترافي</li>
-          <li>شبكة واحدة باسم واحد بدون تقطيع</li>
-          <li>تأمين الشبكة بالكامل</li>
-        </ul>
         <div class="price-note">السعر حسب المعاينة</div>
         <a class="btn btn-wa btn-sm" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D9%82%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%8A%20%D9%81%D8%A7%D9%8A" target="_blank" rel="noopener">اطلب الباقة</a>
       </div>
-      <div class="card pkg">
-        <h3>باقة تأسيس التيار الخفيف</h3>
-        <div class="big">قبل المحارة</div>
-        <div class="sub">للشقق والفلل قيد التشطيب</div>
-        <ul>
-          <li>تأسيس مسارات الكاميرات والشبكة</li>
-          <li>نقاط إنتركم وصوتيات</li>
-          <li>تجهيز كامل لأي نظام مستقبلي</li>
-          <li>تسليم بخريطة نقاط واضحة</li>
-        </ul>
-        <div class="price-note">السعر حسب المعاينة</div>
-        <a class="btn btn-wa btn-sm" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%D8%A7%D9%84%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AE%D9%81%D9%8A%D9%81" target="_blank" rel="noopener">اطلب الباقة</a>
-      </div>
     </div>
+    <div style="text-align:center;margin-top:26px"><a class="link-more" href="products.html">كل الباقات والمنتجات ←</a></div>
   </div>
 </section>
 
-<section id="products">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">المنتجات</div>
-      <h2>منتجات أصلية بضمان، مع التركيب</h2>
-      <p>اطلب أي منتج مباشرة على واتساب ويوصلك بالتركيب.</p>
-    </div>
-    <div class="grid2">
-      <div class="card prod">
-        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div>
-        <div>
-          <h3>كوالين ذكية Smart Door Locks</h3>
-          <p>فتح بالبصمة والكارت والرقم السري والموبايل، موديلات للأبواب الخشب والمصفحة.</p>
-          <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%88%D8%A7%D9%84%D9%8A%D9%86%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9" target="_blank" rel="noopener">اطلب الآن ←</a>
-        </div>
-      </div>
-      <div class="card prod">
-        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
-        <div>
-          <h3>شاشات ووحدات إنتركم مرئي وصوتي</h3>
-          <p>وحدات داخلية وخارجية للفلل والعمارات، مع إمكانية الرد من الموبايل.</p>
-          <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D8%A6%D9%8A" target="_blank" rel="noopener">اطلب الآن ←</a>
-        </div>
-      </div>
-      <div class="card prod">
-        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M5 12a11 11 0 0114 0M8.5 15.5a6 6 0 017 0M12 19h.01"/></svg></div>
-        <div>
-          <h3>راوترات هوائية 4G</h3>
-          <p>إنترنت فوري للمواقع الجديدة والمزارع ومواقع البناء بدون خط أرضي.</p>
-          <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B1%D8%A7%D9%88%D8%AA%D8%B1%D8%A7%D8%AA%204G" target="_blank" rel="noopener">اطلب الآن ←</a>
-        </div>
-      </div>
-      <div class="card prod">
-        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <div>
-          <h3>كاميرات واي فاي متحركة</h3>
-          <p>للمنازل ومراقبة الأطفال، تتحرك 360 درجة وتشتغل على الواي فاي مباشرة.</p>
-          <a class="link-more" href="https://wa.me/201095611634?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%A7%D9%8A%20%D9%81%D8%A7%D9%8A%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">اطلب الآن ←</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="why">
+<section>
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">ليه تربل اس؟</div>
@@ -391,23 +171,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   </div>
 </section>
 
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">سابقة الأعمال</div>
-      <h2>من أرض الواقع</h2>
-      <p>نماذج من أعمال التأسيس والتركيب والتشطيب. معرض الصور الكامل على واتساب.</p>
-    </div>
-    <div class="grid4">
-      <div class="pf-card"><div class="cap">فلل سكنية<small>كاميرات وشبكات وتأسيس</small></div></div>
-      <div class="pf-card"><div class="cap">محلات تجارية<small>كاميرات وصوتيات</small></div></div>
-      <div class="pf-card"><div class="cap">شركات وعيادات<small>تحكم دخول وحضور وانصراف</small></div></div>
-      <div class="pf-card"><div class="cap">أعمال تأسيس<small>تيار خفيف قبل المحارة</small></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="calc" style="background:var(--bg2);border-block:1px solid var(--line)">
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">حاسبة التكلفة</div>
@@ -446,67 +210,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
   </div>
 </section>
 
-<section id="blog" class="blog">
+<section>
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">الدليل الاسترشادي</div>
-      <h2>نصائح تهمك قبل ما تبدأ</h2>
-    </div>
-    <div class="grid3">
-      <div class="card">
-        <div class="thumb"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.5"><path d="M14.7 6.3a5 5 0 00-7 7l-3 3 3 3 3-3a5 5 0 007-7l-3.5 3.5-2.5-2.5 3.5-3.5z"/></svg></div>
-        <div class="body"><h3>نصائح تأسيس التيار الخفيف قبل التشطيب</h3><p>ليه التأسيس قبل المحارة بيوفر عليك تكسير وتكلفة مضاعفة بعدين؟</p></div>
-      </div>
-      <div class="card">
-        <div class="thumb"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
-        <div class="body"><h3>كيف تختار كاميرات المراقبة المناسبة؟</h3><p>الفرق بين IP وAnalog، وإزاي تحدد عدد الكاميرات والتخزين المناسب.</p></div>
-      </div>
-      <div class="card">
-        <div class="thumb"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5aa0ff" stroke-width="1.5"><path d="M5 12a11 11 0 0114 0M8.5 15.5a6 6 0 017 0M12 19h.01"/></svg></div>
-        <div class="body"><h3>حل مشكلة ضعف الواي فاي في الفلل والدوبلكس</h3><p>ليه الريبيتر مش دايماً الحل، وإمتى تحتاج Access Points؟</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" style="background:var(--bg2);border-top:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">تواصل معنا</div>
-      <h2>اطلب معاينتك المجانية دلوقتي</h2>
-    </div>
-    <div class="contact-grid">
-      <div class="c-card">
-        <div class="c-row">
-          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg></div>
-          <div><b>اتصال مباشر</b><a href="tel:+201095611634"><span>01095611634</span></a></div>
-        </div>
-        <div class="c-row">
-          <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 01-9 8.4 8.5 8.5 0 01-3.8-.9L3 21l2-4.9a8.38 8.38 0 01-1-4A8.5 8.5 0 0112 3a8.38 8.38 0 019 8.5z"/></svg></div>
-          <div><b>واتساب</b><a href="https://wa.me/201095611634" target="_blank" rel="noopener"><span>01095611634</span></a></div>
-        </div>
-        <div class="c-row">
-          <div class="ico" style="background:rgba(245,166,35,.12);border-color:rgba(245,166,35,.35)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-          <div><b>نطاق الخدمة</b><span style="direction:rtl">الشروق، مدينتي، الرحاب، وصال، بدر، حدائق العاصمة</span></div>
-        </div>
-      </div>
-      <div class="c-card">
-        <form onsubmit="sendForm(event)">
-          <div class="row">
-            <div><label>الاسم</label><input id="f-name" required placeholder="اسمك الكريم"></div>
-            <div><label>رقم الهاتف</label><input id="f-phone" required type="tel" placeholder="01xxxxxxxxx"></div>
-          </div>
-          <div class="row">
-            <div><label>المنطقة</label>
-              <select id="f-area"><option>مدينة الشروق</option><option>مدينتي</option><option>الرحاب</option><option>وصال</option><option>مدينة بدر</option><option>حدائق العاصمة</option><option>منطقة أخرى</option></select>
-            </div>
-            <div><label>الخدمة المطلوبة</label>
-              <select id="f-service"><option>كاميرات مراقبة</option><option>شبكات وواي فاي</option><option>إنتركم</option><option>أقفال ذكية / تحكم دخول</option><option>أنظمة صوتية / إنذار حريق</option><option>تأسيس تيار خفيف</option><option>عقد صيانة</option><option>أخرى</option></select>
-            </div>
-          </div>
-          <div style="margin-bottom:14px"><label>تفاصيل إضافية (اختياري)</label><textarea id="f-msg" rows="3" placeholder="اكتب أي تفاصيل تساعدنا نجهز لك عرض السعر"></textarea></div>
-          <button class="btn btn-wa" style="width:100%;justify-content:center" type="submit">إرسال طلب المعاينة عبر واتساب</button>
-        </form>
+    <div class="cta-banner">
+      <h2>جاهز تأمّن مكانك؟</h2>
+      <p>احجز معاينة مجانية النهاردة، وفريقنا يوصلك أينما كنت في الشروق، مدينتي، الرحاب، وصال، بدر أو حدائق العاصمة.</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a class="btn btn-gold" href="contact.html">اطلب معاينة مجانية</a>
+        <a class="btn btn-wa" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">كلمنا واتساب</a>
       </div>
     </div>
   </div>
@@ -514,9 +225,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
 
 <footer>
   <div class="wrap">
-    <div class="logo"><span class="mark">SSS</span><span>تربل اس<small>Triple S للأنظمة الذكية والتيار الخفيف</small></span></div>
-    <div>© 2026 تربل اس Triple S — جميع الحقوق محفوظة</div>
+    <div class="fcol">
+      <a class="logo" href="index.html"><span class="mark">SSS</span><span>تربل اس<small>Triple S للأنظمة الذكية والتيار الخفيف</small></span></a>
+      <p style="margin-top:12px">أمانك وتكنولوجيا بيتك في إيد متخصصين.</p>
+    </div>
+    <div class="fcol">
+      <b>أقسام الموقع</b>
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">خدماتنا</a>
+      <a href="products.html">المنتجات والباقات</a>
+      <a href="portfolio.html">سابقة الأعمال</a>
+      <a href="blog.html">المدونة</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="fcol">
+      <b>خدماتنا</b>
+      <a href="services.html#cctv">أنظمة المراقبة والأمان</a>
+      <a href="services.html#network">الشبكات والإنترنت</a>
+      <a href="services.html#intercom">أنظمة الإنتركم</a>
+      <a href="services.html#access">الأقفال الذكية</a>
+      <a href="services.html#sound">الصوتيات وإنذار الحريق</a>
+      <a href="services.html#maintenance">عقود الصيانة</a>
+    </div>
+    <div class="fcol">
+      <b>تواصل معنا</b>
+      <a href="tel:+201095611634">اتصال: <span style="direction:ltr;unicode-bidi:embed">01095611634</span></a>
+      <a href="https://wa.me/201095611634" target="_blank" rel="noopener">واتساب: <span style="direction:ltr;unicode-bidi:embed">01095611634</span></a>
+      <p style="margin-top:8px">الشروق، مدينتي، الرحاب، وصال، بدر، حدائق العاصمة</p>
+    </div>
   </div>
+  <div class="copy">© 2026 تربل اس Triple S — جميع الحقوق محفوظة</div>
 </footer>
 
 <a class="fab-call" href="tel:+201095611634" aria-label="اتصل الآن"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg></a>
@@ -531,15 +269,6 @@ function sendCalc(){
   var t='مرحباً شركة تربل اس، أرغب في عرض سعر تقديري:\nنوع المكان: '+p+'\nالمنطقة: '+a+'\nالخدمة: '+s+'\nالعدد: '+n;
   window.open('https://wa.me/201095611634?text='+encodeURIComponent(t),'_blank');
 }
-function sendForm(e){
-  e.preventDefault();
-  var t='مرحباً شركة تربل اس، أرغب في طلب معاينة مجانية:\nالاسم: '+document.getElementById('f-name').value+
-        '\nالهاتف: '+document.getElementById('f-phone').value+
-        '\nالمنطقة: '+document.getElementById('f-area').value+
-        '\nالخدمة: '+document.getElementById('f-service').value;
-  var m=document.getElementById('f-msg').value; if(m) t+='\nتفاصيل: '+m;
-  window.open('https://wa.me/201095611634?text='+encodeURIComponent(t),'_blank');
-}
 </script>
 </body>
-                </html>
+</html>
