@@ -210,6 +210,45 @@
   </div>
 </section>
 
+<section id="reviews">
+  <div class="wrap">
+    <h2 style="text-align:center">آراء عملائنا</h2>
+    <div id="rv-list" style="display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:20px 0"></div>
+    <div style="max-width:520px;margin:auto;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px">
+      <h3 style="margin-top:0">تعاملت معانا؟ قيّم تجربتك</h3>
+      <input id="rv-name" placeholder="اسمك" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit">
+      <input id="rv-area" placeholder="المنطقة (مثال: الشروق)" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit">
+      <select id="rv-stars" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:inherit;font-family:inherit">
+        <option value="5">★★★★★ ممتاز</option><option value="4">★★★★ جيد جداً</option><option value="3">★★★ جيد</option><option value="2">★★ مقبول</option><option value="1">★ ضعيف</option>
+      </select>
+      <textarea id="rv-text" rows="4" placeholder="اكتب رأيك في الخدمة" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit"></textarea>
+      <button class="btn btn-gold" style="width:100%;justify-content:center" onclick="sendReview()">ابعت تقييمك</button>
+      <p style="font-size:.85rem;opacity:.75;margin:10px 0 0">التقييم بيوصلنا على واتساب، وبنعرض التقييمات الحقيقية من عملائنا بعد مراجعتها.</p>
+    </div>
+  </div>
+</section>
+<script>
+function sendReview(){
+  var n=document.getElementById('rv-name').value.trim(),a=document.getElementById('rv-area').value.trim(),
+      s=document.getElementById('rv-stars').value,t=document.getElementById('rv-text').value.trim();
+  if(!n||!t){alert('من فضلك اكتب اسمك ورأيك');return;}
+  var m='تقييم جديد لتربل اس\nالاسم: '+n+'\nالمنطقة: '+a+'\nالتقييم: '+s+'/5\nالرأي: '+t;
+  window.open('https://wa.me/201095611634?text='+encodeURIComponent(m),'_blank');
+}
+fetch('https://sss-eg.co/reviews.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(L){
+  var box=document.getElementById('rv-list');
+  L.forEach(function(r){
+    var d=document.createElement('div');
+    d.style.cssText='background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px';
+    var st=document.createElement('div');st.style.color='var(--gold)';st.textContent='★'.repeat(r.stars||5);
+    var p=document.createElement('p');p.textContent=r.text;
+    var w=document.createElement('strong');w.textContent=r.name+(r.area?' - '+r.area:'');
+    d.append(st,p,w);box.appendChild(d);
+  });
+  if(!L.length){box.style.display='none';}
+}).catch(function(){});
+</script>
+
 <section>
   <div class="wrap">
     <div class="cta-banner">
