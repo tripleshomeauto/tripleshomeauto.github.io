@@ -216,25 +216,37 @@
     <h2 style="text-align:center">آراء عملائنا</h2>
     <div id="rv-list" style="display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:20px 0;direction:rtl"></div>
     <div style="max-width:520px;margin:auto;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px">
-      <h3 style="margin-top:0">تعاملت معانا؟ قيّم تجربتك</h3>
+      <h3 id="write-review" style="margin-top:0">اكتب تقييمك</h3>
       <input id="rv-name" placeholder="اسمك" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit">
       <input id="rv-area" placeholder="المنطقة (مثال: الشروق)" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit">
       <select id="rv-stars" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:inherit;font-family:inherit">
         <option value="5">★★★★★ ممتاز</option><option value="4">★★★★ جيد جداً</option><option value="3">★★★ جيد</option><option value="2">★★ مقبول</option><option value="1">★ ضعيف</option>
       </select>
       <textarea id="rv-text" rows="4" placeholder="اكتب رأيك في الخدمة" style="width:100%;margin-bottom:10px;padding:11px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font-family:inherit"></textarea>
-      <button class="btn btn-gold" style="width:100%;justify-content:center" onclick="sendReview()">ابعت تقييمك</button>
-      <p style="font-size:.85rem;opacity:.75;margin:10px 0 0">التقييم بيوصلنا على واتساب، وبنعرض التقييمات الحقيقية من عملائنا بعد مراجعتها.</p>
+      <input id="rv-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
+      <button id="rv-btn" class="btn btn-gold" style="width:100%;justify-content:center" onclick="sendReview()">ابعت تقييمك</button>
+      <div id="rv-msg" role="status" style="margin-top:10px;font-weight:600"></div>
+      <p style="font-size:.85rem;opacity:.75;margin:10px 0 0">التقييم بيوصلنا ونراجعه الأول، وبنعرض التقييمات الحقيقية من عملائنا بعد الموافقة عليها.</p>
     </div>
   </div>
 </section>
 <script>
 function sendReview(){
   var n=document.getElementById('rv-name').value.trim(),a=document.getElementById('rv-area').value.trim(),
-      s=document.getElementById('rv-stars').value,t=document.getElementById('rv-text').value.trim();
-  if(!n||!t){alert('من فضلك اكتب اسمك ورأيك');return;}
-  var m='تقييم جديد لتربل اس\nالاسم: '+n+'\nالمنطقة: '+a+'\nالتقييم: '+s+'/5\nالرأي: '+t;
-  window.open('https://wa.me/201095611634?text='+encodeURIComponent(m),'_blank');
+      s=document.getElementById('rv-stars').value,t=document.getElementById('rv-text').value.trim(),
+      msg=document.getElementById('rv-msg'),btn=document.getElementById('rv-btn');
+  if(document.getElementById('rv-honey').value){return;}
+  if(!n||!t){msg.style.color='#ff8a80';msg.textContent='من فضلك اكتب اسمك ورأيك';return;}
+  btn.disabled=true;msg.style.color='inherit';msg.textContent='جاري الإرسال...';
+  fetch('https://formsubmit.co/ajax/sss.ahmed.fahmy@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({'الاسم':n,'المنطقة':a,'التقييم':s+'/5','الرأي':t,_subject:'تقييم جديد على موقع Triple S',_captcha:'false',_template:'table'})})
+  .then(function(r){return r.json()}).then(function(j){
+    if(j.success==='true'||j.success===true){
+      msg.style.color='var(--gold)';msg.textContent='شكراً لك! وصلنا تقييمك وهيظهر على الموقع بعد مراجعته.';
+      ['rv-name','rv-area','rv-text'].forEach(function(i){document.getElementById(i).value=''});
+    }else{throw 0}
+  }).catch(function(){msg.style.color='#ff8a80';msg.textContent='حصلت مشكلة في الإرسال، جرّب تاني بعد شوية.'})
+  .finally(function(){btn.disabled=false});
 }
 fetch('https://sss-eg.co/reviews.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(L){
   var box=document.getElementById('rv-list');
@@ -313,3 +325,4 @@ function sendCalc(){
 </script>
 </body>
 </html>
+
