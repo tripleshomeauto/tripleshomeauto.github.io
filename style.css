@@ -165,3 +165,11 @@ footer .copy{text-align:center;margin-top:24px;padding-top:18px;border-top:1px s
 .card .thumb.cover{background:#0b1730}
 .card .thumb.cover img{object-fit:cover;background:transparent}
 .card:hover .thumb img{transform:scale(1.03)}
+
+/* video blocks */
+.vid-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:820px){.vid-grid{grid-template-columns:1fr}}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.vid video{width:100%;display:block;background:#000;aspect-ratio:9/16;object-fit:cover}
+.vid.wide video{aspect-ratio:16/9}
+.vid .cap{padding:12px 16px;color:var(--mut);font-size:.9rem}
