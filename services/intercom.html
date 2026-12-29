@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أنظمة الإنتركم | تربل اس Triple S</title>
+<meta name="description" content="إنتركم صوتي ومرئي للفلل والعمارات، وجرس بكاميرا، وفتح الباب من الموبايل.">
+<link rel="canonical" href="https://sss-eg.co/services/intercom.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://sss-eg.co/style.css">
+<style>
+.lk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:980px){.lk-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.lk-grid{grid-template-columns:1fr}}
+.lk-card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.lk-card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.lk-card .thumb{aspect-ratio:4/3;background:linear-gradient(160deg,#16294a,#0b1830);display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line);position:relative}
+.lk-card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.lk-card .thumb svg{width:74px;height:74px;opacity:.9}
+.lk-card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.lk-card h3{font-size:1.06rem;font-weight:800;margin:0}
+.lk-card p{color:var(--mut);font-size:.9rem;margin:0}
+.lk-card .opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.lk-card .opts span{background:rgba(47,123,255,.12);border:1px solid rgba(47,123,255,.32);color:var(--blue2);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.lk-card .go{color:var(--gold);font-weight:800;font-size:.9rem}
+.lk-detail{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media(max-width:900px){.lk-detail{grid-template-columns:1fr;gap:24px}}
+.lk-shot{background:linear-gradient(160deg,#16294a,#0b1830);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1}
+.lk-shot img{width:100%;height:100%;object-fit:cover}
+.lk-shot svg{width:150px;height:150px;opacity:.85}
+.lk-info h2{font-size:1.3rem;margin-bottom:10px}
+.lk-info p.body{color:var(--txt);font-size:.96rem;margin-bottom:12px}
+.lk-opts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 22px}
+@media(max-width:560px){.lk-opts{grid-template-columns:1fr}}
+.lk-opts li{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:.88rem;font-weight:700;display:flex;gap:9px;align-items:center}
+.lk-opts li .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.lk-note{background:rgba(245,166,35,.08);border:1px solid rgba(245,166,35,.3);border-radius:14px;padding:14px 18px;color:var(--gold2);font-size:.88rem;font-weight:700;margin-bottom:20px}
+.lk-back{color:var(--blue2);font-weight:800;font-size:.9rem;display:inline-block;margin-bottom:14px}
+.lk-spec{width:100%;border-collapse:collapse;margin-top:8px;font-size:.9rem}
+.lk-spec th,.lk-spec td{text-align:start;padding:11px 12px;border-bottom:1px solid var(--line)}
+.lk-spec th{color:var(--mut);font-weight:700;width:44%}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);gap:10px}}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+.model{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.model .ph{aspect-ratio:4/3;background:linear-gradient(160deg,#16294a,#0b1830);display:flex;align-items:center;justify-content:center}
+.model .ph img{width:100%;height:100%;object-fit:cover}
+.model .ph svg{width:64px;height:64px;opacity:.85}
+.model .tx{padding:16px 18px 20px}
+.model h3{font-size:1rem;margin-bottom:8px}
+.model ul{list-style:none}
+.model ul li{color:var(--mut);font-size:.86rem;padding-inline-start:16px;position:relative;margin-bottom:4px}
+.model ul li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:6px;height:6px;border-radius:2px;background:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+.step{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step b{display:block;color:var(--gold);font-size:1.3rem;margin-bottom:6px}
+.step h3{font-size:.98rem;margin-bottom:6px}
+.step p{color:var(--mut);font-size:.86rem;margin:0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://sss-eg.co/index.html">
+      <span class="mark">SSS</span>
+      <span>تربل اس<small>Triple S للأنظمة الذكية والتيار الخفيف</small></span>
+    </a>
+    <input type="checkbox" id="menu-toggle">
+    <nav class="nav-links">
+      <a href="https://sss-eg.co/index.html">الرئيسية</a>
+      <a href="https://sss-eg.co/services.html" class="active">خدماتنا</a>
+      <a href="https://sss-eg.co/products.html">المنتجات والباقات</a>
+      <a href="https://sss-eg.co/locks/">الكوالين</a>
+      <a href="https://sss-eg.co/portfolio.html">سابقة الأعمال</a>
+      <a href="https://sss-eg.co/blog.html">المدونة</a>
+      <a href="https://sss-eg.co/contact.html">تواصل معنا</a>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-wa btn-sm" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">واتساب</a>
+      <label class="burger" for="menu-toggle" aria-label="القائمة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></label>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <a class="lk-back" href="https://sss-eg.co/services.html">→ كل الخدمات</a>
+    <h1>أنظمة الإنتركم</h1>
+    <p>إنتركم صوتي ومرئي للفلل والعمارات، وجرس بكاميرا، وفتح الباب من الموبايل.</p>
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">إيه اللي بنعمله</div><h2>شوف مين على الباب قبل ما تفتح</h2><p>الإنتركم مش رفاهية: بيخليك تعرف مين على الباب من غير ما تنزل، وبتفتح للي إنت عايزه بس.</p></div>
+    <div class="grid2">
+      <div class="card"><h3>إنتركم مرئي</h3><p>شاشة داخلية بتشوف فيها اللي على الباب وتتكلم معاه وتفتحله.</p></div>
+      <div class="card"><h3>إنتركم صوتي</h3><p>سماعة وصوت واضح للعمارات والفلل، بحل بسيط وتكلفة أقل.</p></div>
+      <div class="card"><h3>جرس بكاميرا</h3><p>جرس خارجي بكاميرا وشاشة داخلية، يشوف ويتكلم ويفتح.</p></div>
+      <div class="card"><h3>فتح من الموبايل</h3><p>تفتح الباب من موبايلك وانت بره البيت، وتشوف مين بيرن.</p></div>
+    </div>
+  </div>
+</section>
+<section class="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid4"><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg></div><h3>صيانة الأنظمة القديمة</h3><p>بنصلح الأنظمة القائمة بدل تغييرها.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg></div><h3>تركيب للعمارات</h3><p>وحدات خارجية لكل شقة ووحدات داخلية.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg></div><h3>ربط بالموبايل</h3><p>الرد والفتح من التطبيق.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg></div><h3>تسليم مجرب</h3><p>بنجرب كل وحدة معاك قبل ما نمشي.</p></div></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">الأنواع والموديلات</div><h2>الأنواع</h2><p>اختار حسب المكان: فيلا، عمارة، أو باب شقة.</p></div>
+    <div class="lk-grid">
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم مرئي بشاشة</h3><ul><li>شاشة داخلية</li><li>كاميرا خارجية</li><li>فتح الباب من الشاشة</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم صوتي</h3><ul><li>سماعة داخلية</li><li>وحدات خارجية للعمارات</li><li>تكلفة أقل</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>جرس بكاميرا</h3><ul><li>كاميرا وجرس في جهاز واحد</li><li>شاشة داخلية</li><li>رد وصوت</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم على الموبايل</h3><ul><li>رد وفتح من التطبيق</li><li>من أي مكان</li><li>تسجيل الزوار</li></ul></div></div>
+    </div>
+  </div>
+</section>
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">من شغلنا</div><h2>صور حقيقية من التركيبات</h2></div>
+    <div class="gal">
+      <img src="img/icom-board.webp" alt="أنظمة الإنتركم" loading="lazy">
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="cta-banner">
+      <div><h2 style="font-size:1.5rem;margin-bottom:6px">عايز نعمل الحاجة دي عندك؟</h2><p style="color:var(--mut);margin:0">ابعتلنا تفاصيل المكان وطلب معاينة مجانية، ونقولك الحل والتكلفة بعد المعاينة.</p></div>
+      <a class="btn btn-wa" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener">اطلب معاينة مجانية</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fcol">
+      <a class="logo" href="https://sss-eg.co/index.html"><span class="mark">SSS</span><span>تربل اس<small>Triple S للأنظمة الذكية والتيار الخفيف</small></span></a>
+      <p style="margin-top:12px">أمانك وتكنولوجيا بيتك في إيد متخصصين.</p>
+    </div>
+    <div class="fcol">
+      <b>أقسام الموقع</b>
+      <a href="https://sss-eg.co/index.html">الرئيسية</a>
+      <a href="https://sss-eg.co/services.html">خدماتنا</a>
+      <a href="https://sss-eg.co/products.html">المنتجات والباقات</a>
+      <a href="https://sss-eg.co/locks/">الكوالين</a>
+      <a href="https://sss-eg.co/portfolio.html">سابقة الأعمال</a>
+      <a href="https://sss-eg.co/blog.html">المدونة</a>
+      <a href="https://sss-eg.co/contact.html">تواصل معنا</a>
+    </div>
+    <div class="fcol">
+      <b>خدماتنا</b>
+      <a href="https://sss-eg.co/services/cctv.html">أنظمة المراقبة والأمان</a>
+      <a href="https://sss-eg.co/services/network.html">الشبكات والإنترنت</a>
+      <a href="https://sss-eg.co/services/intercom.html">أنظمة الإنتركم</a>
+      <a href="https://sss-eg.co/locks/">الأقفال الذكية</a>
+      <a href="https://sss-eg.co/services/sound.html">الصوتيات وإنذار الحريق</a>
+      <a href="https://sss-eg.co/services/maintenance.html">عقود الصيانة</a>
+    </div>
+    <div class="fcol">
+      <b>تواصل معنا</b>
+      <a href="tel:+201095611634">اتصال: <span style="direction:ltr;unicode-bidi:embed">01095611634</span></a>
+      <a href="https://wa.me/201095611634" target="_blank" rel="noopener">واتساب: <span style="direction:ltr;unicode-bidi:embed">01095611634</span></a>
+      <p style="margin-top:8px">الشروق، مدينتي، الرحاب، وصال، بدر، حدائق العاصمة</p>
+    </div>
+  </div>
+  <div class="copy">© 2026 تربل اس Triple S — جميع الحقوق محفوظة</div>
+</footer>
+
+<a class="fab-call" href="tel:+201095611634" aria-label="اتصل الآن"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg></a>
+<a class="fab-wa" href="https://wa.me/201095611634?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%B1%D8%A8%D9%84%20%D8%A7%D8%B3%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener" aria-label="واتساب"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.1c-.23.65-1.35 1.24-1.87 1.29-.5.05-1.12.07-1.8-.11a16 16 0 01-1.63-.6c-2.87-1.24-4.74-4.12-4.88-4.31-.14-.19-1.17-1.55-1.17-2.96s.74-2.1 1-2.39c.26-.29.57-.36.76-.36h.55c.18.01.41-.06.64.5.23.57.8 1.97.87 2.11.07.14.12.31.02.5-.09.19-.14.31-.28.48l-.43.5c-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.46.21.53.33.07.11.07.66-.16 1.3z"/></svg></a>
+
+</body>
+</html>
+
