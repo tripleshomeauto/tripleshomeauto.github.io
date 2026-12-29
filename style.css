@@ -177,5 +177,5 @@ footer .copy{text-align:center;margin-top:24px;padding-top:18px;border-top:1px s
 .model .ph.product{background:#fff}
 .model .ph.product img{object-fit:contain;padding:10px}
 
-.card .thumb.product{background:#fff}
+.card .thumb.product{background:#fff;aspect-ratio:1/1}
 .card .thumb.product img{object-fit:contain;padding:8px}
