@@ -60,6 +60,12 @@
 .step h3{font-size:.98rem;margin-bottom:6px}
 .step p{color:var(--mut);font-size:.86rem;margin:0}
 </style>
+<style id="brand-strip-css">
+.brand-strip{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px}
+.brand-chip{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:18px 30px;font-size:1.02rem;font-weight:800;letter-spacing:.06em;color:#fff;direction:ltr;text-align:center;min-width:170px;transition:.25s}
+.brand-chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+@media(max-width:560px){.brand-chip{min-width:130px;padding:14px 18px;font-size:.95rem}}
+</style>
 </head>
 <body>
 <header>
@@ -112,10 +118,10 @@
   <div class="wrap">
     <div class="sec-head"><div class="kicker">الأنواع والموديلات</div><h2>الأنواع</h2><p>اختار حسب المكان: فيلا، عمارة، أو باب شقة.</p></div>
     <div class="lk-grid">
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم مرئي بشاشة</h3><ul><li>شاشة داخلية</li><li>كاميرا خارجية</li><li>فتح الباب من الشاشة</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم صوتي</h3><ul><li>سماعة داخلية</li><li>وحدات خارجية للعمارات</li><li>تكلفة أقل</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>جرس بكاميرا</h3><ul><li>كاميرا وجرس في جهاز واحد</li><li>شاشة داخلية</li><li>رد وصوت</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>إنتركم على الموبايل</h3><ul><li>رد وفتح من التطبيق</li><li>من أي مكان</li><li>تسجيل الزوار</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="8" r="2"/><path d="M9 14h6M9 17h6"/></svg></div><div class="tx"><h3>إنتركم مرئي بشاشة</h3><ul><li>شاشة داخلية</li><li>كاميرا خارجية</li><li>فتح الباب من الشاشة</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="8" r="2"/><path d="M9 14h6M9 17h6"/></svg></div><div class="tx"><h3>إنتركم صوتي</h3><ul><li>سماعة داخلية</li><li>وحدات خارجية للعمارات</li><li>تكلفة أقل</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="8" r="2"/><path d="M9 14h6M9 17h6"/></svg></div><div class="tx"><h3>جرس بكاميرا</h3><ul><li>كاميرا وجرس في جهاز واحد</li><li>شاشة داخلية</li><li>رد وصوت</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="8" r="2"/><path d="M9 14h6M9 17h6"/></svg></div><div class="tx"><h3>إنتركم على الموبايل</h3><ul><li>رد وفتح من التطبيق</li><li>من أي مكان</li><li>تسجيل الزوار</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -135,6 +141,18 @@
     </div>
   </div>
 </section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">ماركات بنشتغل بيها</div><h2>إنتركم من ماركات معروفة</h2></div>
+    <div class="brand-strip">
+        <div class="brand-chip">Commax</div>
+        <div class="brand-chip">Auta</div>
+        <div class="brand-chip">Hikvision Video Com.</div>
+    </div>
+  </div>
+</section>
+
 
 <footer>
   <div class="wrap">

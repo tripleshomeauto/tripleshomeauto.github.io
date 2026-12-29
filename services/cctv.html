@@ -60,6 +60,12 @@
 .step h3{font-size:.98rem;margin-bottom:6px}
 .step p{color:var(--mut);font-size:.86rem;margin:0}
 </style>
+<style id="brand-strip-css">
+.brand-strip{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px}
+.brand-chip{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:18px 30px;font-size:1.02rem;font-weight:800;letter-spacing:.06em;color:#fff;direction:ltr;text-align:center;min-width:170px;transition:.25s}
+.brand-chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+@media(max-width:560px){.brand-chip{min-width:130px;padding:14px 18px;font-size:.95rem}}
+</style>
 </head>
 <body>
 <header>
@@ -112,10 +118,10 @@
   <div class="wrap">
     <div class="sec-head"><div class="kicker">الأنواع والموديلات</div><h2>الأنواع اللي بنركبها</h2><p>كل نوع ليه استخدامه: داخلي، خارجي، متحرك، أو واي فاي.</p></div>
     <div class="lk-grid">
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>كاميرا داخلية</h3><ul><li>للمحلات والمكاتب والشقق</li><li>شكل صغير ومش باين</li><li>ليل ونهار</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>كاميرا خارجية</h3><ul><li>مقاومة للمطر والشمس</li><li>مدى رؤية أوسع</li><li>للأبواب والأسوار والجراجات</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>كاميرا متحركة 360</h3><ul><li>بتلف وتغطي المكان كله</li><li>تتبع الحركة</li><li>تسجيل صوت</li></ul></div></div>
-      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><div class="tx"><h3>كاميرا واي فاي</h3><ul><li>بدون أسلاك</li><li>تركيب سريع</li><li>للبيت والمكتب الصغير</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></svg></div><div class="tx"><h3>كاميرا داخلية</h3><ul><li>للمحلات والمكاتب والشقق</li><li>شكل صغير ومش باين</li><li>ليل ونهار</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></svg></div><div class="tx"><h3>كاميرا خارجية</h3><ul><li>مقاومة للمطر والشمس</li><li>مدى رؤية أوسع</li><li>للأبواب والأسوار والجراجات</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></svg></div><div class="tx"><h3>كاميرا متحركة 360</h3><ul><li>بتلف وتغطي المكان كله</li><li>تتبع الحركة</li><li>تسجيل صوت</li></ul></div></div>
+      <div class="model"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="1.4"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></svg></div><div class="tx"><h3>كاميرا واي فاي</h3><ul><li>بدون أسلاك</li><li>تركيب سريع</li><li>للبيت والمكتب الصغير</li></ul></div></div>
       <div class="model"><div class="ph"><img src="img/cctv-monitor.webp" alt="جهاز تسجيل وشاشة" loading="lazy"></div><div class="tx"><h3>جهاز تسجيل وشاشة</h3><ul><li>NVR أو DVR حسب النظام</li><li>هارد تخزين داخلي</li><li>شاشة عرض لمتابعة الكاميرات</li></ul></div></div>
     </div>
   </div>
@@ -137,6 +143,19 @@
     </div>
   </div>
 </section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">ماركات بنشتغل بيها</div><h2>أنظمة كاميرات من أشهر الماركات</h2></div>
+    <div class="brand-strip">
+        <div class="brand-chip">Hikvision</div>
+        <div class="brand-chip">HiLook</div>
+        <div class="brand-chip">TP-Link</div>
+        <div class="brand-chip">Tapo</div>
+    </div>
+  </div>
+</section>
+
 
 <footer>
   <div class="wrap">
