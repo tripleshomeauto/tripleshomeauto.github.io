@@ -59,6 +59,20 @@
 .step b{display:block;color:var(--gold);font-size:1.3rem;margin-bottom:6px}
 .step h3{font-size:.98rem;margin-bottom:6px}
 .step p{color:var(--mut);font-size:.86rem;margin:0}
+
+.lk-cats{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:900px){.lk-cats{grid-template-columns:1fr}}
+.lk-cat{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.lk-cat:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.lk-cat-img{aspect-ratio:16/10;background:#fff;overflow:hidden;border-bottom:1px solid var(--line)}
+.lk-cat-img img{width:100%;height:100%;object-fit:cover;display:block}
+.lk-cat-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px}
+.lk-cat-body h3{font-size:1.15rem;font-weight:800;margin:0}
+.lk-cat-body p{color:var(--mut);font-size:.9rem;margin:0}
+.lk-cat-models{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0}
+.lk-cat-models li{background:rgba(47,123,255,.1);border:1px solid rgba(47,123,255,.3);border-radius:12px;padding:7px 11px;font-size:.78rem;display:flex;flex-direction:column;gap:2px}
+.lk-cat-models li strong{color:#fff;font-weight:800}
+.lk-cat-models li span{color:var(--blue2);font-weight:700}
 </style>
 <style id="work-gal-css">
 .work-gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -122,7 +136,51 @@
 <section style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">اختار الكالون اللي يناسب بابك</div>
+      <div class="kicker">فئات الكوالين</div>
+      <h2>أربع فئات على حسب طريقة الفتح</h2>
+      <p>من الكود والكارت لحد الوش والكاميرا — كل فئة فيها الموديلات المتاحة وأوبشنز كل واحد.</p>
+    </div>
+    <div class="lk-cats">
+      <article class="lk-cat">
+        <div class="lk-cat-img"><img src="img/cat-tier1.webp" alt="كوالين كود وكارت" loading="lazy"></div>
+        <div class="lk-cat-body">
+          <h3>كود وكارت</h3>
+          <p>أبسط حل: تفتح بالكود أو الكارت، ومن غير مفاتيح. مناسب للشقق والمكاتب والفنادق.</p>
+          <ul class="lk-cat-models"><li><strong>Levana Hotel MRF</strong><span>كارت + كود + مفتاح احتياطي</span></li><li><strong>SIB GL208A</strong><span>كود + كارت + بصمة</span></li></ul>
+        </div>
+      </article>
+      <article class="lk-cat">
+        <div class="lk-cat-img"><img src="img/cat-tier2.webp" alt="كوالين بصمة وكود وكارت" loading="lazy"></div>
+        <div class="lk-cat-body">
+          <h3>بصمة وكود وكارت</h3>
+          <p>الفتح بالبصمة أو الكود أو الكارت، وكمان من الموبايل في بعض الموديلات. الأنسب للاستخدام اليومي.</p>
+          <ul class="lk-cat-models"><li><strong>Levana I19 AI</strong><span>بصمة + كود + كارت + موبايل</span></li><li><strong>SIB GLS05A</strong><span>بصمة + كود + كارت</span></li><li><strong>Levana K12AI</strong><span>بصمة + كود + كارت</span></li></ul>
+        </div>
+      </article>
+      <article class="lk-cat">
+        <div class="lk-cat-img"><img src="img/cat-tier3.webp" alt="كوالين بصمة وكاميرا" loading="lazy"></div>
+        <div class="lk-cat-body">
+          <h3>بصمة وكاميرا</h3>
+          <p>كاميرا مدمجة في الكالون تصوّر اللي واقف على الباب قبل ما تفتح، وتشوفها على الموبايل.</p>
+          <ul class="lk-cat-models"><li><strong>Levana D02i</strong><span>بصمة + كاميرا + كود</span></li><li><strong>Levana I19 Camera</strong><span>بصمة + كاميرا + موبايل</span></li><li><strong>Levana I7AI</strong><span>بصمة + كاميرا</span></li></ul>
+        </div>
+      </article>
+      <article class="lk-cat">
+        <div class="lk-cat-img"><img src="img/cat-tier4.webp" alt="كوالين بصمة ووش" loading="lazy"></div>
+        <div class="lk-cat-body">
+          <h3>بصمة ووش</h3>
+          <p>أعلى مستوى: تفتح بوشك من غير ما تلمس الكالون، ومعاها بصمة وكود وكارت.</p>
+          <ul class="lk-cat-models"><li><strong>Levana I12 Face</strong><span>وش + بصمة + كود</span></li><li><strong>Levana I16 Face</strong><span>وش + بصمة + كاميرا</span></li><li><strong>SIB L03F3 Face</strong><span>وش + بصمة + كارت</span></li><li><strong>SIB GL209A Face</strong><span>وش + كارت</span></li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">حسب نوع الباب</div>
       <h2>كل كالون بأوبشناته</h2>
       <p>دوس على أي كالون تشوف وصفه وكل الأوبشنز اللي فيه.</p>
     </div>
