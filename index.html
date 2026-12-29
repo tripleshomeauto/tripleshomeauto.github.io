@@ -22,9 +22,11 @@
 .card[href] .link-more{display:inline-block}
 </style>
 <style>
-.card[href] .thumb{aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line);background:#0b1730}
-.card[href] .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.3s}
-.card[href]:hover .thumb img{transform:scale(1.04)}
+.card[href] .thumb{aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line);background:#fff}
+.card[href] .thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:.3s;background:#fff}
+.card[href].card-work .thumb{background:#0b1730}
+.card[href].card-work .thumb img{object-fit:cover;background:transparent}
+.card[href]:hover .thumb img{transform:scale(1.03)}
 </style>
 </head>
 <body>
@@ -123,13 +125,13 @@
         <p>كوالين بالبصمة والكارت، Access Control وأجهزة حضور وانصراف.</p>
         <span class="link-more">التفاصيل ←</span>
       </a>
-      <a class="card" href="https://sss-eg.co/services/sound.html">
+      <a class="card card-work" href="https://sss-eg.co/services/sound.html">
         <div class="thumb"><img src="services/img/img-card-sound.webp" alt="الأنظمة الصوتية وإنذار الحريق" loading="lazy"></div>
         <h3>الأنظمة الصوتية وإنذار الحريق</h3>
         <p>ساوند سيستم للمحلات والمساجد، وإنذار حريق معتمد للمنشآت.</p>
         <span class="link-more">التفاصيل ←</span>
       </a>
-      <a class="card" href="https://sss-eg.co/services/maintenance.html">
+      <a class="card card-work" href="https://sss-eg.co/services/maintenance.html">
         <div class="thumb"><img src="services/img/img-card-maint.webp" alt="عقود الصيانة الدورية" loading="lazy"></div>
         <h3>عقود الصيانة الدورية</h3>
         <p>باقات صيانة شهرية وسنوية تضمن استمرارية أنظمتك بدون أعطال.</p>
